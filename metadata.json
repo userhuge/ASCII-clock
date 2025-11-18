@@ -1,0 +1,5 @@
+{
+  "name": "Chronos ASCII",
+  "description": "A retro-styled generator that creates ASCII art of analog clocks showing specific times.",
+  "requestFramePermissions": []
+}
